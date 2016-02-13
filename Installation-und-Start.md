@@ -12,4 +12,5 @@ Um Better Meetings zu installieren wird ein aktuelle Version von NodeJS[(Link)](
 `sudo npm install`
 4. Einen Kaffe holen
 5. Sails starten mit:    
-`sails lift`  
+`sails lift`
+6. Sollte die Konfigurationen nicht verändert worden sein lässt sich die Better Meetings nun unter http://localhost:1337/ im Browser deines Vertrauens aufrufen.  
