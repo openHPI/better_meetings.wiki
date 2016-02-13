@@ -14,7 +14,7 @@ In ihrer Umsetzung folgen sie dem folgenden Klassendiagramm:
 
 Das Model Person repräsentiert alle möglichen Nutzer des Systems in der Datenbank.
 
-##Meetingseries
+##MeetingSeries
 
 `identity: 'meetingseries'`
 
@@ -26,13 +26,13 @@ Das Model Meetingseries repräsentiert eine Art Meta-Veranstaltung, deren einzel
 
 Das Model Meeting repräsentiert eine einzelne Instazierung aus einer Meetingserie, ein Meeting muss sogar zu eioner Meetingserie gehören. Es speichert Teilnehmer, Tagesordnungspunkte, Todos und sonstige Einzelheiten.
 
-##Agendaitem
+##AgendaItem
 
 `identity: 'agendaitem'`
 
 Agendaitem-Model repräsentier einzelne Tagesordnungspunkte, die einem Meeting angehängt werden.
 
-##Todoitem
+##ToDoItem
 
 `identity: 'todoitem'`
 
