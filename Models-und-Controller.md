@@ -1,3 +1,13 @@
+##Allgemein
+
+Die Controller und Models liegen unter:
+`BetterMeetingsWithReact/api/controllers/` und 
+`BetterMeetingsWithReact/api/models/` 
+
+In ihrer Umsetzung folgen sie dem folgenden Klassendiagramm:
+
+![Klassendiagramm Better Meetings](https://raw.githubusercontent.com/openHPI/better_meetings/master/misc/klassendiagramm.png)
+
 ##Person
 
 Das Model Person repräsentiert alle möglichen Nutzer des Systems in der Datenbank.
