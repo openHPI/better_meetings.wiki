@@ -6,6 +6,7 @@ Für den Entwichklungsprozess haben wir uns für einen Disk-Speicher als Datenba
 
 `BetterMeetingsWithReact/config/models.js`
 
+Die verwendete Datenbank kann jederzeit un auch in Abhängigkeit der Betriebsumgebung durch das Editieren weniger Parameter geändert werden.
 
 ###Assoziationen
 
