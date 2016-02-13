@@ -37,3 +37,7 @@ Agendaitem-Model repräsentier einzelne Tagesordnungspunkte, die einem Meeting a
 `identity: 'todoitem'`
 
 Das Todoitem-Model fasst alle einzelnen Todos.
+
+##Assoziationen zwischen den Models
+
+Mehr dazu auf der Seite [Datenbank](https://github.com/openHPI/better_meetings/wiki/Datenbank)
