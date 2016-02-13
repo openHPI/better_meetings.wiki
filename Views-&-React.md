@@ -1,3 +1,7 @@
 ##Views
 
+Im Projekt verwenden wir das CSS-JS-Frontend-Framework [Bootstrap](http://getbootstrap.com). Dazu verwenden wir das kommerzielle Bootstrap Theme [Nifty](https://www.google.de/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&cad=rja&uact=8&ved=0ahUKEwj0kPPL5fXKAhXiDZoKHU6yAvEQFggfMAA&url=https%3A%2F%2Fwrapbootstrap.com%2Ftheme%2Fnifty-responsive-admin-template-WB0048JF7&usg=AFQjCNGl6OZSK2WpXjJkuTg_5iHrikyz6w&sig2=rTOZypZ6sFzeL_vfkrqxtw&bvm=bv.114195076,d.bGs).
+
+Noch irgendein Satz zu less.
+ 
 ##React
