@@ -8,7 +8,7 @@ Die Controller und Models liegen unter:
 
 In ihrer Umsetzung folgen sie dem folgenden Klassendiagramm:
 
-![Klassendiagramm Better Meetings](https://raw.githubusercontent.com/openHPI/better_meetings/master/misc/klassendiagramm.png)
+![Klassendiagramm Better Meetings](https://raw.githubusercontent.com/openHPI/better_meetings/master/misc/classdiagramm.png)
 
 ##Person
 
