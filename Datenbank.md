@@ -1,12 +1,12 @@
 ###ORM
 
-SailsJS kommt ab Werk mit einer Datenbankabstraktion [Waterline ORM](https://github.com/balderdashy/waterline), die es dem Entwickler ermöglicht, unabhängig der eingesetzten Datenbanktechnik, die Datenmodelle und Schemes in einer für alle Technik einheitlichen Sprache zur formulieren.
+SailsJS kommt ab Werk mit einer Datenbankabstraktion [Waterline ORM](https://github.com/balderdashy/waterline), die es dem Entwickler ermöglicht, unabhängig der eingesetzten Datenbanktechnik, die Datenmodelle und Schemes in einer für alle Techniken einheitlichen Sprache zur formulieren.
 
-Für den Entwichklungsprozess haben wir uns für einen Disk-Speicher als Datenbank entschieden, um von möglichst vielen Orten aus lokal entwickeln zu können. Die entsprechenden Einstellungen dazu sind hier zu treffen:
+Für den Entwicklungsprozess haben wir uns für einen Disk-Speicher als Datenbank entschieden, um von möglichst vielen Orten aus lokal entwickeln zu können. Die entsprechenden Einstellungen dazu sind hier vorzunehmen:
 
 `BetterMeetingsWithReact/config/models.js`
 
-Die verwendete Datenbank kann jederzeit un auch in Abhängigkeit der Betriebsumgebung durch das Editieren weniger Parameter geändert werden.
+Die verwendete Datenbank kann jederzeit auch in Abhängigkeit der Betriebsumgebung durch das Editieren weniger Parameter geändert werden.
 
 ###Assoziationen
 
