@@ -6,6 +6,6 @@ Hier ist Geduld gefragt. Wir setzten Browserify ein, dass zunächst ein 100.000 
 
 Einfach in "..\BetterMeetingsWithReact\assets\app\components\" einen Ordner names "es6" erstellen
 
-##Unter Windows: Permission Error auf .tmp folger 
+##Unter Windows: Permission Error auf .tmp folder 
 
 Hier muss man sicherstellen, dass folgender Ordner nicht schreibgeschützt ist: "...\better_meetings\BetterMeetingsWithReact\.tmp"
