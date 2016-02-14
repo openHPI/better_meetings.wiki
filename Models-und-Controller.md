@@ -1,5 +1,7 @@
 ##Allgemein
 
+Die Sails Dokumentation für [Controller](http://sailsjs.org/#!/documentation/concepts/Controllers) und [Models](http://sailsjs.org/#!documentation/models) ist sehr zu empfehlen.
+
 Die Controller und Models liegen unter:
 `BetterMeetingsWithReact/api/controllers/` und 
 `BetterMeetingsWithReact/api/models/` 
