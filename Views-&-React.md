@@ -10,7 +10,7 @@ In diesem Projekt verwenden wir die JS-Library [React](https://facebook.github.i
 Die React-Komponenten befinden sich in `BetterMeetingsWithReact/assets/app/components/`
 
 Die Komponentenarchitektur sieht wie folgt aus:
-![Klassendiagramm Better Meetings](https://raw.githubusercontent.com/openHPI/better_meetings/master/misc/componentstructure.png)
+![Komponentenarchitektur Better Meetings](https://raw.githubusercontent.com/openHPI/better_meetings/master/misc/componentstructure.png)
 
 Die Komponenten FluxAdminApp und FluxMeetingApp sind in den Views `BetterMeetingsWithReact/views/amdin.ejs` und `BetterMeetingsWithReact/views/meeting.ejs` eingebunden und sind über die Routes `/admin` bzw. `/meeting` erreichbar.
 
