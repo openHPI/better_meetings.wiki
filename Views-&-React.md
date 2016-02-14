@@ -6,4 +6,5 @@ Für die Stylesheets verwenden wir den CSS-Preprozessor [less](http://lesscss.or
  
 ##React
 
-In diesem Projekt verwenden wir die JS-Library [React](https://facebook.github.io/react/) auf Grundlage der [Fluxarchitektur](https://facebook.github.io/flux/docs/overview.html). Die React-Komponenten befinden sich in  
+In diesem Projekt verwenden wir die JS-Library [React](https://facebook.github.io/react/) auf Grundlage der [Fluxarchitektur](https://facebook.github.io/flux/docs/overview.html).
+Die React-Komponenten befinden sich in `BetterMeetingsWithReact/assets/app/components/`
