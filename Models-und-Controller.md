@@ -4,7 +4,7 @@ Die Sails Dokumentation für [Controller](http://sailsjs.org/#!/documentation/co
 
 Die Controller und Models liegen unter:
 `BetterMeetingsWithReact/api/controllers/` und 
-`BetterMeetingsWithReact/api/models/` 
+`BetterMeetingsWithReact/api/models/` .
 
 In ihrer Umsetzung folgen sie dem folgenden Klassendiagramm:
 
@@ -15,7 +15,7 @@ In ihrer Umsetzung folgen sie dem folgenden Klassendiagramm:
 `identity: 'person'`
 
 Das Model Person repräsentiert alle möglichen Nutzer des Systems in der Datenbank, also Admins, reguläre Nutzer (Nutzername, Passwort, Emailadresse), Gäste (Nutzername, Emailadresse) und einmalige Gäste.
-Reguläre Nutzer werden zu einer MeetingSeries eingeladen.
+Reguläre Nutzer werden zu einer MeetingSeries eingeladen. Eine Person kann zugewiesene ToDoItems und erstellte ToDoItems besitzen.
 
 ##MeetingSeries
 
@@ -27,20 +27,20 @@ Das Model MeetingSeries repräsentiert eine Art Meta-Veranstaltung, deren einzel
 
 `identity: 'meeting'`
 
-Das Model Meeting repräsentiert eine einzelne Instazierung aus einer Meetingserie, ein Meeting muss sogar zu eioner Meetingserie gehören. Es speichert Teilnehmer, Tagesordnungspunkte, Todos und sonstige Einzelheiten.
-Jedes Meeting besitzt einen eindeutigen Link, der beim Erstellen des Meetings durch den Admin generiert wird und an alle hinterlegten Teilnehmer gesendet werden soll.
+Das Model Meeting repräsentiert eine einzelne Instanziierung aus einer Meetingserie. Ein Meeting muss sogar zu einer MeetingSeries gehören. Es speichert Teilnehmer, Tagesordnungspunkte (AgendaItems) und sonstige Einzelheiten.
+Zudem besitzt jedes Meeting einen eindeutigen Link, der beim Erstellen des Meetings durch den Admin generiert und an alle hinterlegten Teilnehmer gesendet werden soll.
 
 ##AgendaItem
 
 `identity: 'agendaitem'`
 
-Agendaitem-Model repräsentier einzelne Tagesordnungspunkte, die einem Meeting angehängt werden.
+Ein Agendaitem repräsentiert einzelne Tagesordnungspunkte, die einem Meeting angehängt werden. Dieses kann eine Beschreibung, untergeordnete Tagesordnungspunkte (subAgendaItems) und eine Liste an Todos (ToDoItems) besitzen.
 
 ##ToDoItem
 
 `identity: 'todoitem'`
 
-Das Todoitem-Model fasst alle einzelnen Todos.
+Das ToDoItem repräsentiert ein einzelnes Todo. Es ist einem AgendaItem zugewiesen und kann eine Beschreibung, einen Autor, eine zugewiesene Person und andere Kleinigkeiten besitzen.
 
 ##Assoziationen zwischen den Models
 
