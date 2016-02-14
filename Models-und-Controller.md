@@ -12,19 +12,21 @@ In ihrer Umsetzung folgen sie dem folgenden Klassendiagramm:
 
 `identity: 'person'`
 
-Das Model Person repräsentiert alle möglichen Nutzer des Systems in der Datenbank.
+Das Model Person repräsentiert alle möglichen Nutzer des Systems in der Datenbank, also Admins, reguläre Nutzer (Nutzername, Passwort, Emailadresse), Gäste (Nutzername, Emailadresse) und einmalige Gäste.
+Reguläre Nutzer werden zu einer MeetingSeries eingeladen.
 
 ##MeetingSeries
 
 `identity: 'meetingseries'`
 
-Das Model Meetingseries repräsentiert eine Art Meta-Veranstaltung, deren einzelne Instanzen die einzelnen realen Meetings sind. Die Meetingseries dienen dazu gemeinsame Daten für eine Serie au Einzelveranstaltungen vorzuhalten. So können zum Beispiel Todos aus dem vorherigen Meeting, die nicht abgehakt worden sind, in die nächste Instanz der Serie übergeben werden. 
+Das Model MeetingSeries repräsentiert eine Art Meta-Veranstaltung, deren einzelne Instanzen die einzelnen realen Meetings sind. Die MeetingSeries dienen dazu, gemeinsame Daten für eine Serie aus Einzelveranstaltungen vorzuhalten. So können zum Beispiel AgendaItems mit ihren zugehörigen ToDoItems aus dem vorherigen Meeting, die nicht abgehakt worden sind, in die nächste Instanz der Serie übergeben werden. 
 
 ##Meeting 
 
 `identity: 'meeting'`
 
 Das Model Meeting repräsentiert eine einzelne Instazierung aus einer Meetingserie, ein Meeting muss sogar zu eioner Meetingserie gehören. Es speichert Teilnehmer, Tagesordnungspunkte, Todos und sonstige Einzelheiten.
+Jedes Meeting besitzt einen eindeutigen Link, der beim Erstellen des Meetings durch den Admin generiert wird und an alle hinterlegten Teilnehmer gesendet werden soll.
 
 ##AgendaItem
 
