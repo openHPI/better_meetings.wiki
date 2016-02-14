@@ -1,6 +1,6 @@
 ##Voraussetzungen
 
-Um Better Meetings zu installieren wird ein aktuelle Version von NodeJS[(Link)](https://nodejs.org/en/), sowie der Zugriff auf die lokale Shell benötigt.
+Um Better Meetings zu installieren wird ein aktuelle Version von [NodeJS](https://nodejs.org/en/), sowie der Zugriff auf die lokale Shell benötigt.
 
 ##Los geht's
 
