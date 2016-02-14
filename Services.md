@@ -12,7 +12,7 @@
 * zum automatischen Erstellen einer Person und Hinzufügen zum jeweiligen Meeting
 
 ##QrCodeService
-
+* stellt einen QrCode für ein Meeting bereit, um Gästen ein effizientes teilnehmen am Meeting zu ermöglichen
 
 ##UrlService
 * zum Erstellen eines Links für ein Meeting
