@@ -1,5 +1,3 @@
-###Services
-
 ##EmailService
 
 * zum Generieren der Einladungsemail an alle hinterlegten MeetingSeries-members
