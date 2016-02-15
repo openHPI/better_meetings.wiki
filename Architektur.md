@@ -8,4 +8,4 @@ Die Applikation für den Meeting-View wurde auf der Basis der [Flux](https://fac
 
 ## Klassendiagramm
 
-Mehr zur Architektur sowie ein Klassendiagramm ist auf der Seite [Models und Controller](https://github.com/openHPI/better_meetings/wiki/Models und Controller) zu finden
+Mehr zur Architektur sowie ein Klassendiagramm ist auf den Seiten [Models und Controller](https://github.com/openHPI/better_meetings/wiki/Models und Controller) und [Views und React](https://github.com/openHPI/better_meetings/wiki/Views-&-React) zu finden.
