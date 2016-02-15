@@ -4,4 +4,4 @@ Das Projekt wurde in [SailsJS](http://sailsjs.org/), einem [MVC-Framework](https
 
 ## Klassendiagramm
 
-Mehr zur Architektur sowie ein Klassendiagramm ist auf der Seite [Models and Controller](https://github.com/openHPI/better_meetings/wiki/Models and Controllers) zu finden
+Mehr zur Architektur sowie ein Klassendiagramm ist auf der Seite [Models and Controller](https://github.com/openHPI/better_meetings/wiki/Models and Controller) zu finden
