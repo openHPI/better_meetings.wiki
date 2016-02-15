@@ -12,6 +12,8 @@ Mit den Policies werden zurzeit der MeetingController und der MeetingseriesContr
 So erlauben wir nur angemeldeten Nutzern (Gast oder Admin) bei einem Meeting teilzunehmen.
 Und nur Admins dürfen auf die Inhalte einer Meetingseries zugreifen.
 
+<br>
+
 Ein Beispiel für die Absicherung des MeetingControllers in der policies.js ist  
     
     MeetingController: {  
