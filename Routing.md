@@ -11,5 +11,5 @@ Das Routing befindet sich unter:
 Die Routen können in der o.g. `routes.js` entweder für die GET- oder für die POST-Http-Methode erstellt werden. Jedoch werden für die Echtzeitfunktionalität unbedingt POST-Routen benötigt.
 
 __Beispiel:__  
-`    'GET /meetingseries/view/:id': 'MeetingSeriesController.view',`
-    `'POST /meetingseries/delete': 'MeetingSeriesController.delete',``
+`    'GET /meetingseries/view/:id': 'MeetingSeriesController.view',`  
+`    'POST /meetingseries/delete': 'MeetingSeriesController.delete',`
