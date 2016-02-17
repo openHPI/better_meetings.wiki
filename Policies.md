@@ -7,12 +7,14 @@ Eine genauere Dokumentation ist [hier](http://sailsjs.org/documentation/concepts
 
 ### User Authentication
 
-Mit den Policies werden zurzeit der MeetingController und der MeetingseriesController abgesichert.
+Mit den Policies werden zurzeit der MeetingController, MeetingseriesController, DashboardController und der PersonController abgesichert.
 
 So erlauben wir nur angemeldeten Nutzern (Gast oder Admin) bei einem Meeting teilzunehmen.
-Und nur Admins dürfen auf die Inhalte einer Meetingseries zugreifen.
+Und nur Admins einer Meetingseries dürfen auf die Inhalte dieser zugreifen.
 
-<br>
+Nur angemeldete Nutzer haben Zugriff auf das Dashboard.
+
+### Demo
 
 Ein Beispiel für die Absicherung des MeetingControllers in der policies.js ist  
     
