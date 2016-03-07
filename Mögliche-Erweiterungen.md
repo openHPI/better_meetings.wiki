@@ -1,1 +1,1 @@
-unsubscribe von Summary Emails einer MeetingSeries
+# Unsubscribe von Summary Emails einer MeetingSeries, z.B. als Link unten in Summary Email
