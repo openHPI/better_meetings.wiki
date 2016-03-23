@@ -6,7 +6,3 @@
 ##Views
 
 ##Services
-+ finalisieren des Erstellens eines eindeutigen Links je Meeting
-+ finalisieren des Sendens einer Zusammenfassungsmail an alle Teilnehmer
-+ finalisieren des Sendes einer Einladungsmail an alle hinterlegten Meetingseries-Teilnehmer
-+ finalisieren des Erstellens eines QR-Codes zum Teilnehmen an einem laufenden Meeting
