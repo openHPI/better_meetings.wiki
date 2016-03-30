@@ -12,6 +12,6 @@ Die React-Komponenten befinden sich in `BetterMeetingsWithReact/assets/app/compo
 Die Komponentenarchitektur sieht wie folgt aus:
 ![Komponentenarchitektur Better Meetings](https://raw.githubusercontent.com/openHPI/better_meetings/master/misc/componentstructure.png)
 
-Die Komponenten FluxAdminApp und FluxMeetingApp sind in den Views `BetterMeetingsWithReact/views/amdin.ejs` und `BetterMeetingsWithReact/views/meeting.ejs` eingebunden und sind über die Routes `/admin` bzw. `/meeting` erreichbar.
+Die Komponenten der FluxMeetingApp werden in dem View `BetterMeetingsWithReact/views/meeting.ejs` eingebunden und sind über die Route `/meeting/id/"eigeneURL"` erreichbar.
 
 
