@@ -5,7 +5,7 @@ Im Projekt verwenden wir das CSS-JS-Frontend-Framework [Bootstrap](http://getboo
 Für die Stylesheets verwenden wir den CSS-Preprozessor [less](http://lesscss.org/).
 
 Folgende Views wurden realisiert
-+ `dashboard.ejs`dient dem angemeldeten User als Übersicht für eigene Meetingserien und alle anstehenden Meetings
++ `dashboard.ejs` dient dem angemeldeten User als Übersicht für eigene Meetingserien und alle anstehenden Meetings
 + `meeting.ejs` implementiert die Kernfunktion der Applikation
 + `meetingserien.ejs` stellt den Überblick über eine Meetingseries dar. In diesem View kann die Meetingseries angepasst und neue Meetings erstellt werden.
 + `todos.ejs` liefert eine Übersicht über alle Aufgaben, die einem User in den Meetings zugeteilt wurden.
